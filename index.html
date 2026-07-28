@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <h1> Habit Tracker</h1>
+            <p>Build Better Habits Every Day</p>
+        </header>
+
+        <!-- Form Input -->
+        <section class="add-habit">
+
+            <h2>Add New Habit</h2>
+
+            <div class="input-group">
+
+                <input
+                    type="text"
+                    id="habitInput"
+                    placeholder="Enter your habit..."
+                >
+
+                <button id="addHabitBtn">
+                    <i class="fa-solid fa-plus"></i>
+                    Add
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Summary -->
+        <section class="summary">
+
+            <div class="summary-card">
+                <i class="fa-solid fa-list"></i>
+                <h3>Total Habit</h3>
+                <span id="totalHabit">0</span>
+            </div>
+
+            <div class="summary-card">
+                <i class="fa-solid fa-circle-check"></i>
+                <h3>Completed</h3>
+                <span id="completedHabit">0</span>
+            </div>
+
+            <div class="summary-card">
+                <i class="fa-solid fa-hourglass-half"></i>
+                <h3>Pending</h3>
+                <span id="pendingHabit">0</span>
+            </div>
+
+        </section>
+
+        </section>
+
+        <!-- Summary streak -->
+        <section class="summary streak">
+
+            <div class="summary-card">
+
+                <h3>🔥 Current Streak</h3>
+
+                <span id="currentStreak">0</span>
+
+            </div>
+
+            <div class="summary-card">
+
+                <h3>🏆 Best Streak</h3>
+
+                <span id="bestStreak">0</span>
+
+            </div>
+
+        </section>
+
+        <!-- Progress -->
+        <section class="progress-section">
+
+            <div class="progress-header">
+                <h2>Today's Progress</h2>
+                <span id="progressPercent">0%</span>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+        </section>
+
+        <!-- Filter -->
+        <section class="filter-section">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="completed">
+                Completed
+            </button>
+
+            <button class="filter-btn" data-filter="pending">
+                Pending
+            </button>
+
+        </section>
+
+        <!-- Habit List -->
+        <section class="habit-section">
+
+            <div class="habit-header">
+                <h2>Your Habits</h2>
+                <span id="habitCount">0 Habit</span>
+            </div>
+
+            <div id="habitList"></div>
+
+        </section>
+
+        <section class="history-section">
+
+            <h2>History</h2>
+
+            <div id="historyList">
+
+            </div>
+
+    </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
